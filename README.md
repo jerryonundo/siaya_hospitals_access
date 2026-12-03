@@ -65,14 +65,22 @@ The county-level percentages above are population-weighted estimates for the sel
 
 ## Maps and Outputs
 
-The repository contains thematic maps illustrating:
+## Maps and Outputs
 
-- Spatial distribution of mapped healthcare facilities.
-- Population distribution across the selected wards.
-- Number of mapped healthcare facilities by ward.
-- Accessibility at 5 km, 10 km, 15 km and 20 km.
-- Estimated population outside the 5 km network-distance threshold.
+### Healthcare Facility Distribution
+![Healthcare Facilities](Maps/Distribution of Mapped Health Facilities by Ward in Siaya County, Kenya.png)
 
+### Population Distribution
+![Population Distribution](Maps/Spatial Distribution of Population across Siaya County Wards, Kenya.png)
+
+### Facility Counts by Ward
+![Facility Counts](Maps/Distribution of Mapped Health Facilities by Ward in Siaya County, Kenya..png)
+
+### Healthcare Accessibility
+![Accessibility Maps](Maps/Siaya_Healthcare_Accessibility.png)
+
+### Population Outside 5 km
+![Population Outside 5 km](Estimated Population Outside 5 km Road-Network Distance of Mapped Health Facilities in Siaya County, Kenya.png)
 ## Limitations
 
 The findings should be interpreted in light of the following limitations:
