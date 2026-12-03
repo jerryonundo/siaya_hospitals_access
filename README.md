@@ -78,6 +78,13 @@ The county-level percentages above are population-weighted estimates for the sel
 
 ### Population Outside 5 km
 ![Population Outside 5 km](Maps/Population_outside_5KM_road.png)
+
+## Project Documents
+
+- [Final Report](Report/HEALTHCARE_ACCESSIBILITY_SIAYA.pdf)
+- [Final Analytical Table](Results/Siaya_Final_Analytical_Table.csv)
+- [Data Sources](Data/Documentation/DATA_SOURCES.md)
+- [Project Workflow](Documentation/PROJECT_WORKFLOW.md)
 ## Limitations
 
 The findings should be interpreted in light of the following limitations:
