@@ -65,8 +65,6 @@ The county-level percentages above are population-weighted estimates for the sel
 
 ## Maps and Outputs
 
-## Maps and Outputs
-
 ### Healthcare Facility Distribution
 ![Healthcare Facilities](Maps/Distribution of Mapped Health Facilities by Ward in Siaya County, Kenya.png)
 
